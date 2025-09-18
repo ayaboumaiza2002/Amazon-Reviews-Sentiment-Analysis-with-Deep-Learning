@@ -22,7 +22,7 @@ Analyser les avis clients Amazon et prédire leur sentiment (Négatif, Neutre, P
 
 📊 **Résultats**  
 - Le modèle atteint une précision de plus de **80%** sur les données de test.  
-- Bonne capacité à distinguer avis négatifs, neutres et positifs.  
+
 
 👩‍💻 **Réalisé par**  
 Aya Boumaiza — Master 2, Data Science et Systèmes Intelligents  
